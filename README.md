@@ -2,7 +2,7 @@
 <h3 align="center">Geospatial & Full-Stack Software Engineer · WebGIS, Spatial AI, Systems Automation & Self-Hosted Infrastructure</h3>
 
 <p align="center">
-  Building GPU-accelerated 3D mapping platforms, production web & mobile applications, guardrailed spatial AI copilots, structural engineering automation, and self-hosted infrastructure — from Tunisia 🇹🇳.
+  Building GPU-accelerated 3D mapping platforms, production web & mobile applications, guardrailed spatial AI copilots, engineering automation, and self-hosted infrastructure — from Tunisia 🇹🇳.
 </p>
 
 <p align="center">
@@ -14,10 +14,10 @@
 
 ### What I Build
 
-- 🗺️ **3D Cartography & WebGIS** — GPU-accelerated interactive maps, custom vector tile pipelines, and multi-criteria spatial feasibility tools with **MapLibre GL JS**, **deck.gl**, **ArcGIS Maps SDK**, **PostGIS**, and **Go**.
-- 🤖 **Guardrailed Spatial AI** — Natural-language GIS workflows powered by **in-browser WebGPU LLMs**, strict schema/SQL allowlisting, and adversarial evaluation suites.
-- 🏗️ **Full-Stack Web, Mobile & Engineering Systems** — End-to-end platforms with **React**, **TypeScript**, **React Native (Expo)**, **FastAPI**, **Django / DRF**, **Go**, **GraphQL**, and **Godot** — plus engineering automation with **C / .NET**, **Python**, and the **Autodesk Robot Structural Analysis SDK**.
-- 🖥️ **Self-Hosting, DevOps & Hardware** — Operating containerized multi-service stacks on **Linux VPS** with **Docker**, **Caddy**, **Nginx**, and **Cloudflare**, alongside embedded **ESP32 / Raspberry Pi** tinkering.
+- 🗺️ **3D Cartography, Renewables & Spatial Analytics** — GPU-accelerated maps, custom **Go** vector tile pipelines, solar/building mapping platforms, and multi-risk siting tools with **MapLibre GL JS**, **deck.gl**, **ArcGIS Maps SDK**, and **PostGIS**.
+- 🤖 **Guardrailed Spatial AI & Quantitative Tools** — Natural-language GIS copilots powered by **in-browser WebGPU LLMs** with strict SQL/schema allowlisting, alongside real-time data processing and backtesting systems (**FastAPI**, **CCXT**, **Pine Script**).
+- 🏗️ **Full-Stack Web, Mobile & Engineering Automation** — Production real-estate, e-commerce, and analytics apps (**React**, **TypeScript**, **React Native / Expo**, **FastAPI**, **Django / DRF**, **Go**, **GraphQL**, **Godot**), plus structural engineering automation using **Python**, **C / .NET**, and the **Autodesk Robot Structural Analysis SDK**.
+- 🖥️ **Self-Hosting, DevOps & Hardware** — Operating containerized multi-service stacks on **Linux VPS** with **Docker**, **Caddy**, **Nginx**, **Cloudflare Tunnels**, and **PostgreSQL / PLpgSQL**, alongside **ESP32 / Raspberry Pi** hardware builds.
 
 ---
 
@@ -61,7 +61,7 @@
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL_%2F_PLpgSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
 ![Celery](https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white)
 ![Robot Structural Analysis SDK](https://img.shields.io/badge/Robot_Structural_Analysis_SDK-0696D7?style=flat-square&logo=autodesk&logoColor=white)
@@ -71,7 +71,7 @@
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Caddy](https://img.shields.io/badge/Caddy-1F88C0?style=flat-square&logo=caddy&logoColor=white)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare_Tunnels-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 ![Linux VPS](https://img.shields.io/badge/Linux_VPS_%2F_Self--Hosting-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![ESP32 / Raspberry Pi](https://img.shields.io/badge/ESP32_%2F_Raspberry_Pi-C51A4A?style=flat-square&logo=raspberrypi&logoColor=white)
 ![WebGPU / WebLLM](https://img.shields.io/badge/WebGPU_%2F_WebLLM-6B21A8?style=flat-square)
