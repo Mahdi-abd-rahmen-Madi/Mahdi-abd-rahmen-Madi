@@ -6,11 +6,8 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/mahdi-madi-a835a0188/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:mahdiabderrahmen@duck.com"><img src="https://img.shields.io/badge/Email-mahdiabderrahmen%40duck.com-DE5833?style=for-the-badge&logo=duckduckgo&logoColor=white" alt="Email" /></a>
-  <a href="https://codepen.io/mahdi-abd-rahmen-madi"><img src="https://img.shields.io/badge/CodePen-000000?style=for-the-badge&logo=codepen&logoColor=white" alt="CodePen" /></a>
-  <a href="https://instagram.com/mahdi_abd_rahmen"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="https://fb.com/mahdi.abdrahmen.madi"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
+  <a href="https://www.linkedin.com/in/mahdi-m-a835a0188/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:mahdiabderrahmen@tutanota.com"><img src="https://img.shields.io/badge/Email-mahdiabderrahmen%40tutanota.com-840010?style=for-the-badge&logo=tuta&logoColor=white" alt="Email" /></a>
 </p>
 
 ---
