@@ -1,8 +1,8 @@
 <h1 align="center">Hi 👋, I'm Mahdi Madi</h1>
-<h3 align="center">Geospatial Software Engineer & GIS Analyst · WebGIS, 3D Cartography & Applied Spatial AI</h3>
+<h3 align="center">Geospatial & Full-Stack Software Engineer · WebGIS, 3D Cartography, Spatial AI & Self-Hosted Infrastructure</h3>
 
 <p align="center">
-  Building GPU-accelerated 3D mapping applications, full-stack spatial analysis platforms, and guardrailed AI copilots for GIS — from Tunisia 🇹🇳.
+  Building GPU-accelerated 3D mapping platforms, full-stack web & mobile apps, guardrailed spatial AI copilots, and self-hosted infrastructure — from Tunisia 🇹🇳.
 </p>
 
 <p align="center">
@@ -16,8 +16,8 @@
 
 - 🗺️ **3D & WebGL2 Cartography** — High-performance interactive maps with **MapLibre GL JS**, **deck.gl**, and **ArcGIS Maps SDK**.
 - 🤖 **Guardrailed Spatial AI** — Natural-language GIS workflows with **in-browser WebGPU LLMs**, strict schema/SQL allowlisting, and adversarial evaluation harnesses.
-- 🏗️ **Full-Stack Geospatial Systems** — Parcel-level feasibility, multi-criteria decision analysis (**MCDA**), **PostGIS** spatial databases, **GraphQL** APIs, and **OGC WMS** integrations.
-- 🤝 **Open to Collaborating** on WebGIS engineering, urban/environmental analytics, and geospatial AI tooling.
+- 🏗️ **Full-Stack, Mobile & Engineering Automation** — Production web apps (**React**, **TypeScript**, **Python**, **Go**, **GraphQL**, **PostGIS**), mobile apps (**React Native / Expo**), **Godot**, and engineering integrations with **C / .NET** and the **Autodesk Robot Structural Analysis SDK**.
+- 🖥️ **Self-Hosting & Infrastructure** — Deploying and operating containerized services on **Linux VPS** with **Docker**, **Caddy**, and **Nginx**.
 
 ---
 
@@ -44,21 +44,32 @@
 ![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white)
 ![OGC WMS](https://img.shields.io/badge/OGC_WMS_%2F_GeoJSON-2E7D32?style=flat-square)
 
-**Frontend & Engineering**
+**Web, Mobile & Interactive**
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Godot Engine](https://img.shields.io/badge/Godot-478CBF?style=flat-square&logo=godotengine&logoColor=white)
 
-**Backend, Data & AI**
+**Backend, Systems & Engineering SDKs**
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Robot Structural Analysis SDK](https://img.shields.io/badge/Robot_Structural_Analysis_SDK-0696D7?style=flat-square&logo=autodesk&logoColor=white)
+
+**Infrastructure, Self-Hosting & AI / Testing**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+![Caddy](https://img.shields.io/badge/Caddy-1F88C0?style=flat-square&logo=caddy&logoColor=white)
+![Linux VPS](https://img.shields.io/badge/Linux_VPS_%2F_Self--Hosting-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![WebGPU / WebLLM](https://img.shields.io/badge/WebGPU_%2F_WebLLM-6B21A8?style=flat-square)
 ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
