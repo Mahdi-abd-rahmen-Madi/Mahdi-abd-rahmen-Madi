@@ -1,8 +1,8 @@
 <h1 align="center">Hi 👋, I'm Mahdi Madi</h1>
-<h3 align="center">Geospatial & Full-Stack Software Engineer · WebGIS, 3D Cartography, Spatial AI & Self-Hosted Infrastructure</h3>
+<h3 align="center">Geospatial & Full-Stack Software Engineer · WebGIS, Spatial AI, Systems Automation & Self-Hosted Infrastructure</h3>
 
 <p align="center">
-  Building GPU-accelerated 3D mapping platforms, full-stack web & mobile apps, guardrailed spatial AI copilots, and self-hosted infrastructure — from Tunisia 🇹🇳.
+  Building GPU-accelerated 3D mapping platforms, production web & mobile applications, guardrailed spatial AI copilots, structural engineering automation, and self-hosted infrastructure — from Tunisia 🇹🇳.
 </p>
 
 <p align="center">
@@ -12,16 +12,16 @@
 
 ---
 
-### What I Work On
+### What I Build
 
-- 🗺️ **3D & WebGL2 Cartography** — High-performance interactive maps with **MapLibre GL JS**, **deck.gl**, and **ArcGIS Maps SDK**.
-- 🤖 **Guardrailed Spatial AI** — Natural-language GIS workflows with **in-browser WebGPU LLMs**, strict schema/SQL allowlisting, and adversarial evaluation harnesses.
-- 🏗️ **Full-Stack, Mobile & Engineering Automation** — Production web apps (**React**, **TypeScript**, **Python**, **Go**, **GraphQL**, **PostGIS**), mobile apps (**React Native / Expo**), **Godot**, and engineering integrations with **C / .NET** and the **Autodesk Robot Structural Analysis SDK**.
-- 🖥️ **Self-Hosting & Infrastructure** — Deploying and operating containerized services on **Linux VPS** with **Docker**, **Caddy**, and **Nginx**.
+- 🗺️ **3D Cartography & WebGIS** — GPU-accelerated interactive maps, custom vector tile pipelines, and multi-criteria spatial feasibility tools with **MapLibre GL JS**, **deck.gl**, **ArcGIS Maps SDK**, **PostGIS**, and **Go**.
+- 🤖 **Guardrailed Spatial AI** — Natural-language GIS workflows powered by **in-browser WebGPU LLMs**, strict schema/SQL allowlisting, and adversarial evaluation suites.
+- 🏗️ **Full-Stack Web, Mobile & Engineering Systems** — End-to-end platforms with **React**, **TypeScript**, **React Native (Expo)**, **FastAPI**, **Django / DRF**, **Go**, **GraphQL**, and **Godot** — plus engineering automation with **C / .NET**, **Python**, and the **Autodesk Robot Structural Analysis SDK**.
+- 🖥️ **Self-Hosting, DevOps & Hardware** — Operating containerized multi-service stacks on **Linux VPS** with **Docker**, **Caddy**, **Nginx**, and **Cloudflare**, alongside embedded **ESP32 / Raspberry Pi** tinkering.
 
 ---
 
-### Featured Projects
+### Featured Public Projects
 
 | Project | Description | Stack | Links |
 |---|---|---|---|
@@ -29,7 +29,6 @@
 | **Spatial Copilot** | Guardrailed AI copilot for ArcGIS Maps SDK using in-browser WebGPU LLMs or a zero-leak server proxy, with recursive-descent SQL allowlisting and a 25-case adversarial eval suite. | `ArcGIS SDK` · `WebLLM` · `React 19` · `Vitest` · `Playwright` | [Repo](https://github.com/Mahdi-abd-rahmen-Madi/spatial-copilot) · [Live Demo](https://mahdi-abd-rahmen-madi.github.io/spatial-copilot/) |
 | **Caelus** | Multi-risk geospatial feasibility platform for French datacenter siting with BRGM Géorisques WMS overlays, MCDA scoring, and parcel-level analysis. | `MapLibre GL` · `React` · `TypeScript` · `PostGIS` · `WMS` | [Repo](https://github.com/Mahdi-abd-rahmen-Madi/caelus-demo) · [Live Demo](https://mahdi-abd-rahmen-madi.github.io/caelus-demo/) |
 | **Forest BD Viewer** | Full-stack GIS viewer and spatial analysis tool for 130k+ IGN French forest plots with PLU/PCI WMS layers. | `TypeScript` · `GraphQL` · `PostGIS` · `TypeORM` · `Turborepo` | [Repo](https://github.com/Mahdi-abd-rahmen-Madi/forest-bd-viewerV1) |
-| **Tunisia Deposits Dashboard** | Interactive WebGIS dashboard visualizing the geological and geographical distribution of mineral deposits across Tunisia. | `Leaflet` · `GeoJSON` · `JavaScript` | [Repo](https://github.com/Mahdi-abd-rahmen-Madi/dashboard) · [Live Demo](https://mahdi-abd-rahmen-madi.github.io/dashboard/Public/) |
 
 ---
 
@@ -57,19 +56,24 @@
 **Backend, Systems & Engineering SDKs**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Django](https://img.shields.io/badge/Django_%2F_DRF-092E20?style=flat-square&logo=django&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
+![Celery](https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white)
 ![Robot Structural Analysis SDK](https://img.shields.io/badge/Robot_Structural_Analysis_SDK-0696D7?style=flat-square&logo=autodesk&logoColor=white)
 
-**Infrastructure, Self-Hosting & AI / Testing**
+**Infrastructure, Self-Hosting, Hardware & AI**
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
 ![Caddy](https://img.shields.io/badge/Caddy-1F88C0?style=flat-square&logo=caddy&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 ![Linux VPS](https://img.shields.io/badge/Linux_VPS_%2F_Self--Hosting-FCC624?style=flat-square&logo=linux&logoColor=black)
+![ESP32 / Raspberry Pi](https://img.shields.io/badge/ESP32_%2F_Raspberry_Pi-C51A4A?style=flat-square&logo=raspberrypi&logoColor=white)
 ![WebGPU / WebLLM](https://img.shields.io/badge/WebGPU_%2F_WebLLM-6B21A8?style=flat-square)
 ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
