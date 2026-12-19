@@ -17,7 +17,7 @@
 - 🗺️ **3D Cartography, Renewables & Spatial Analytics** — GPU-accelerated maps, custom **Go** vector tile pipelines, solar/building mapping platforms, and multi-risk siting tools with **MapLibre GL JS**, **deck.gl**, **ArcGIS Maps SDK**, and **PostGIS**.
 - 🤖 **Guardrailed Spatial AI & Quantitative Tools** — Natural-language GIS copilots powered by **in-browser WebGPU LLMs** with strict SQL/schema allowlisting, alongside real-time data processing and backtesting systems (**FastAPI**, **CCXT**, **Pine Script**).
 - 🏗️ **Full-Stack Web, Mobile & Engineering Automation** — Production real-estate, e-commerce, and analytics apps (**React**, **TypeScript**, **React Native / Expo**, **FastAPI**, **Django / DRF**, **Go**, **GraphQL**, **Godot**), plus structural engineering automation using **Python**, **C / .NET**, and the **Autodesk Robot Structural Analysis SDK**.
-- 🖥️ **Self-Hosting, DevOps & Hardware** — Operating containerized multi-service stacks on **Linux VPS** with **Docker**, **Caddy**, **Nginx**, **Cloudflare Tunnels**, and **PostgreSQL / PLpgSQL**, alongside **ESP32 / Raspberry Pi** hardware builds.
+- 🖥️ **Self-Hosting, DevOps & Hardware** — Operating containerized multi-service stacks on **Linux VPS** with **Docker**, **Caddy**, **Nginx**, **Cloudflare Tunnels**, **Tailscale**, **Pi-hole**, and **PostgreSQL / PLpgSQL**, alongside **ESP32 / Raspberry Pi** hardware builds.
 
 ---
 
@@ -72,6 +72,8 @@
 ![Caddy](https://img.shields.io/badge/Caddy-1F88C0?style=flat-square&logo=caddy&logoColor=white)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare_Tunnels-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+![Tailscale](https://img.shields.io/badge/Tailscale-242424?style=flat-square&logo=tailscale&logoColor=white)
+![Pi-hole](https://img.shields.io/badge/Pi--hole-96060C?style=flat-square&logo=pihole&logoColor=white)
 ![Linux VPS](https://img.shields.io/badge/Linux_VPS_%2F_Self--Hosting-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![ESP32 / Raspberry Pi](https://img.shields.io/badge/ESP32_%2F_Raspberry_Pi-C51A4A?style=flat-square&logo=raspberrypi&logoColor=white)
 ![WebGPU / WebLLM](https://img.shields.io/badge/WebGPU_%2F_WebLLM-6B21A8?style=flat-square)
